@@ -35,3 +35,4 @@ dispatcherd/
 
 # OpenAPI
 openapi.json
+dump.rdb
